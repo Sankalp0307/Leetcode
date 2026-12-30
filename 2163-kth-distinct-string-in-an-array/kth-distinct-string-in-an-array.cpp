@@ -21,7 +21,7 @@ public:
          }
        }
      
-       string s = "";
-       return s; 
+       
+       return ""; 
     }
 };
